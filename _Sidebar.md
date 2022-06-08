@@ -1,4 +1,5 @@
 * [Project Status](https://github.com/pavelhan/pcb/wiki/Project-Status)
+* [Home](https://github.com/pavelhan/pcb/wiki)
 * Design Specification
 * Checklists
 > * [Schematic Review Checklist](https://365.altium.com)

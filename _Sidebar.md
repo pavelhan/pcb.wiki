@@ -3,4 +3,4 @@
 * Checklists
 > * Schematic Review Checklist
 > * Pcb Review Checklist
-* Features
+* [Features](https://github.com/pavelhan/pcb/wiki/Features)

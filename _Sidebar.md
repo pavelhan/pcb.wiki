@@ -1,3 +1,4 @@
-Sidebar
-Option 1
-Option 2
+* [Project Status](https://github.com/pavelhan/pcb/wiki/Project-Status)
+* Design Specification
+* Checklists
+* Features
